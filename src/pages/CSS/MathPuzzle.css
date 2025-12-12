@@ -1,0 +1,226 @@
+/* ============================
+   EQ ROW & SLOTS
+============================ */
+.eq-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.slot-box {
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  border: 4px dashed #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.slot-box:hover {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.slot-filled {
+  border-style: solid;
+  border-color: #444;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.slot-hint {
+  color: #666;
+  font-size: 14px;
+}
+
+/* ============================
+   POOL BALLS (TRUE 3D STYLE)
+============================ */
+.pool-ball,
+.in-slot {
+  width: 76px;
+  height: 76px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 22px;
+  user-select: none;
+  cursor: pointer;
+
+  box-shadow:
+    inset 0 4px 4px rgba(255, 255, 255, 0.6),
+    inset 0 -6px 8px rgba(0, 0, 0, 0.25),
+    0 6px 12px rgba(0, 0, 0, 0.25);
+
+  border: 4px solid rgba(255, 255, 255, 0.35);
+  transition: 0.2s ease;
+}
+
+.pool-ball.selected {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow:
+    inset 0 4px 4px rgba(255, 255, 255, 0.6),
+    inset 0 -6px 8px rgba(0, 0, 0, 0.35),
+    0 12px 18px rgba(0, 0, 0, 0.35);
+  border: 4px solid rgba(255, 255, 255, 0.8);
+}
+
+.pool-ball.used {
+  opacity: 0.25;
+}
+
+/* ============================
+   BALL COLORS — SUPER SHINY
+============================ */
+.ball-1 {
+  background: radial-gradient(circle at 30% 30%, #fff7c0, #ffbf00 80%);
+  color: #111;
+}
+.ball-2 {
+  background: radial-gradient(circle at 30% 30%, #d9e7ff, #1e73d1 80%);
+  color: #fff;
+}
+.ball-3 {
+  background: radial-gradient(circle at 30% 30%, #ffcaca, #d91f1f 80%);
+  color: #fff;
+}
+.ball-4 {
+  background: radial-gradient(circle at 30% 30%, #ffe1f2, #ff6fa3 80%);
+  color: #111;
+}
+.ball-5 {
+  background: radial-gradient(circle at 30% 30%, #ffd7b0, #ff5a00 80%);
+  color: #111;
+}
+.ball-6 {
+  background: radial-gradient(circle at 30% 30%, #c7ffd4, #0ba33a 80%);
+  color: #fff;
+}
+.ball-7 {
+  background: radial-gradient(circle at 30% 30%, #f8e0b0, #9a6300 80%);
+  color: #111;
+}
+.ball-8 {
+  background: radial-gradient(circle at 30% 30%, #888, #111 80%);
+  color: #fff;
+}
+
+/* ============================
+   BALL IN SLOT (LARGER)
+============================ */
+.in-slot {
+  width: 92px;
+  height: 92px;
+  font-size: 26px;
+}
+
+/* ============================
+   OPERATORS & TARGET
+============================ */
+.op-sign {
+  font-size: 44px;
+  font-weight: 800;
+  margin: 0 6px;
+}
+
+.equals {
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.target {
+  font-size: 40px;
+  font-weight: 900;
+  margin-left: 6px;
+}
+
+/* ============================
+   MOBILE
+============================ */
+@media (max-width: 600px) {
+  .pool-ball {
+    width: 60px;
+    height: 60px;
+    font-size: 18px;
+  }
+  .slot-box {
+    width: 92px;
+    height: 92px;
+  }
+  .in-slot {
+    width: 76px;
+    height: 76px;
+    font-size: 20px;
+  }
+  .op-sign {
+    font-size: 28px;
+  }
+  .target {
+    font-size: 28px;
+  }
+}
+@media (max-width: 600px) {
+  .eq-row {
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .slot-box {
+    width: 80px;
+    height: 80px;
+    border-width: 3px;
+  }
+
+  .slot-hint {
+    font-size: 12px;
+  }
+
+  /* ปรับขนาดบอลในช่อง */
+  .in-slot {
+    width: 60px;
+    height: 60px;
+    font-size: 18px;
+  }
+
+  /* ปรับขนาดบอลใน pool */
+  .pool-ball {
+    width: 60px !important;
+    height: 60px !important;
+    font-size: 18px !important;
+  }
+
+  /* ปรับสัญลักษณ์ + - = ให้เล็กลง */
+  .op-sign,
+  .equals,
+  .target {
+    font-size: 20px !important;
+  }
+}
+
+/* Responsive เล็กมาก (iPhone SE, Android รุ่นเล็ก) */
+@media (max-width: 420px) {
+  .slot-box {
+    width: 70px;
+    height: 70px;
+  }
+
+  .in-slot {
+    width: 52px;
+    height: 52px;
+    font-size: 16px;
+  }
+
+  .pool-ball {
+    width: 52px !important;
+    height: 52px !important;
+    font-size: 16px !important;
+  }
+}

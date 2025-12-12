@@ -84,7 +84,7 @@ export default function Sudoku() {
 
   return (
     <div style={{ textAlign: 'center', marginTop: 20 }}>
-      <h1 className="sudoku-header">Sudoku</h1>
+      <h1 className="sudoku-header">Sudoku111</h1>
 
       <div className="sudoku-container">
         <div className="sudoku-board-wrapper">

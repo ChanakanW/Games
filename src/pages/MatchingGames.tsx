@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "../pages/CSS/MatchingGames.css";
+import MathPuzzle from "./MathPuzzle";
+
 
 type Card = {
   uid: string;
@@ -185,6 +188,7 @@ export default function MatchingGames(): JSX.Element {
     setLevelIndex(0);
     startCurrentLevel(0);
   };
+  const navigate = useNavigate();
 
   if (showResults) {
     return (
@@ -215,7 +219,10 @@ export default function MatchingGames(): JSX.Element {
           ))}
         </div>
 
-        <button onClick={restartAll}>เล่นใหม่</button>
+        <div className="results-buttons">
+          <button onClick={restartAll}>เล่นใหม่</button>
+          <button onClick={() => navigate("/MathPuzzle")}>เกมถัดไป</button>
+        </div>
       </div>
     );
   }
