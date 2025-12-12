@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Games/static/css/main.86f8db4b.css",
-    "main.js": "/Games/static/js/main.cac85d37.js",
+    "main.css": "/Games/static/css/main.4bb9db3f.css",
+    "main.js": "/Games/static/js/main.14a0cb0b.js",
     "static/js/453.4981da09.chunk.js": "/Games/static/js/453.4981da09.chunk.js",
     "index.html": "/Games/index.html",
-    "main.86f8db4b.css.map": "/Games/static/css/main.86f8db4b.css.map",
-    "main.cac85d37.js.map": "/Games/static/js/main.cac85d37.js.map",
+    "main.4bb9db3f.css.map": "/Games/static/css/main.4bb9db3f.css.map",
+    "main.14a0cb0b.js.map": "/Games/static/js/main.14a0cb0b.js.map",
     "453.4981da09.chunk.js.map": "/Games/static/js/453.4981da09.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.86f8db4b.css",
-    "static/js/main.cac85d37.js"
+    "static/css/main.4bb9db3f.css",
+    "static/js/main.14a0cb0b.js"
   ]
 }
