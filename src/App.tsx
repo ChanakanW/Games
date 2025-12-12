@@ -2,9 +2,9 @@ import React from "react";
 import { ThemeProvider } from "@mui/material/styles";
 import { Routes, Route } from "react-router-dom";
 import theme from "./locales/th/theme"; 
-import Sudoku from "./pages/Games/Sudoku";
-import CupsAndBall from "./pages/Games/CupsAndBall";
-import MatchingGames from "./pages/Games/MatchingGames/MatchingGames";
+import Sudoku from "./pages/Sudoku";
+import MatchingGames from "./pages/MatchingGames";
+import CupsAndBall from "./pages/CupsAndBall";
 
 function App() {
   return (

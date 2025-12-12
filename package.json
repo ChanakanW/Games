@@ -16,18 +16,14 @@
     "@toolpad/core": "^0.11.0",
     "@types/jest": "^27.0.1",
     "@types/node": "^16.7.13",
-    "@types/react": "^18.0.0",
-    "@types/react-dom": "^18.0.0",
     "axios": "^1.7.9",
     "dayjs": "^1.11.13",
-    "lucide-react": "^0.560.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-router-dom": "^7.0.2",
-    "react-scripts": "5.0.1",
+    "install": "^0.13.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-router-dom": "^6.30.2",
     "styled-components": "^6.1.13",
     "sweetalert2": "^11.15.1",
-    "typescript": "^4.4.2",
     "web-vitals": "^2.1.0"
   },
   "scripts": {
@@ -54,8 +50,13 @@
       "last 1 safari version"
     ]
   },
-  "homepage": "https://chanakanw.github.io/MimiGames",
+  "homepage": "https://ChanakanW.github.io/MiniGames",
   "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.3.7",
+    "ajv": "^6.12.6",
+    "ajv-keywords": "^3.5.2",
+    "react-scripts": "^5.0.1",
+    "typescript": "4.9"
   }
 }
